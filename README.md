@@ -2,7 +2,7 @@
 
 Application 3DS de Shield-77 pour consulter les releases de ses applications, télécharger leurs CIA et, si l’utilisateur le choisit, les installer. La [release 1.1.26](https://github.com/Shield-77/Shield-Updater/releases/tag/1.1.26) contient **ShieldUpdater.cia** (version CIA interne 30).
 
-**État du code public :** le Makefile utilise la version CIA interne 28, alors que la release 1.1.26 annonce la version interne 30. L'archive publique 1.1.24 est historique. La correspondance exacte du dernier CIA avec les sources publiques reste à établir. Les contrôles d'intégrité ne constituent pas une signature indépendante ni une garantie de sécurité absolue.
+**État du code public :** le code de la release 1.1.26 et la version CIA interne **30** sont présents dans cet arbre. Le CIA du dossier source local est identique octet pour octet à celui de la release publique (SHA-256). L'archive ZIP 1.1.24 reste historique. Le fond inférieur et les pistes audio ne sont pas redistribués ici ; une reconstruction depuis ce dépôt diffère donc du CIA officiel. Cette comparaison ne remplace pas une reconstruction indépendante. Les contrôles d'intégrité de l'application ne constituent pas une signature indépendante ni une garantie de sécurité absolue.
 
 ## Télécharger / Download
 
@@ -48,13 +48,13 @@ Pendant l’exécution, la mise en veille est empêchée pour protéger les tran
 - Dépôt : [Shield-77/Shield-Updater](https://github.com/Shield-77/Shield-Updater)
 - CIA officiel : [ShieldUpdater.cia](https://github.com/Shield-77/Shield-Updater/releases/download/1.1.26/ShieldUpdater.cia)
 - Title ID : `000400000A210400`
-- Code public : répertoires [`source/`](source/), [`include/`](include/) et [`tools/`](tools/), ainsi que le [ZIP source 1.1.24](Shield-Updater-source-1.1.24.zip)
+- Code public actuel : répertoires [`source/`](source/), [`include/`](include/) et [`tools/`](tools/) ; [ZIP source 1.1.24](Shield-Updater-source-1.1.24.zip) conservé comme archive historique
 
 La release 1.1.24 conserve aussi l’ancien nom de fichier `ShieldUniversalUpdater.cia` pour la transition des anciennes versions. Le code actuel recherche `ShieldUpdater.cia`. Les deux fichiers de cette release correspondent au même CIA ; l’ancien nom ne désigne pas un autre projet.
 
 Le code original est distribué sous **GPL-3.0-only** ([LICENSE](LICENSE)). Les ressources tierces gardent leurs propres conditions : [NOTICE.md](NOTICE.md), [crédits audio du CIA](LICENSES/MUSIC-CREDITS.md) et [licence de la police](assets/LICENSE-AtkinsonHyperlegible.txt). Un fork doit identifier son origine et ses modifications, sans se présenter comme une publication officielle de Shield-77.
 
-**Différence entre source public et CIA officiel :** le fanart de Callie utilisé sur l’écran inférieur du CIA officiel n’est pas inclus dans ce dépôt. Il est crédité à **kamrikeen** ; aucune autorisation de redistribution n’est documentée ici. Le source public reconstruit cet écran avec le visuel SHIELD. Les pistes musicales du CIA officiel sont également absentes du source public pour alléger le téléchargement. Le lecteur reste dans le code ; sans pistes, il échoue proprement et l’application fonctionne sans musique. La copie privée et le CIA déjà publié ne sont pas modifiés par ce nettoyage.
+**Différence entre source public et CIA officiel :** le fanart de Callie utilisé sur l’écran inférieur du CIA officiel n’est pas inclus dans ce dépôt. Il est crédité à **kamrikeen** ; aucune autorisation de redistribution n’est documentée ici. Le source public reconstruit cet écran avec le visuel SHIELD. Les pistes musicales du CIA officiel sont également absentes du source public : leurs crédits et les autorisations encore incertaines sont détaillés dans [MUSIC-CREDITS.md](LICENSES/MUSIC-CREDITS.md). Le lecteur reste dans le code ; sans pistes, il échoue proprement et l’application fonctionne sans musique. Le CIA déjà publié n’est pas modifié par cette synchronisation documentaire.
 
 ## Compiler
 
@@ -64,7 +64,7 @@ Installer devkitPro/devkitARM, libctru, les portlibs 3DS libcurl, Jansson, mbedT
 make cia MAKEROM=/chemin/makerom BANNERTOOL=/chemin/bannertool
 ```
 
-La sortie attendue est `build/ShieldUpdater.cia`. Une compilation depuis ce source public diffère visuellement et musicalement du CIA officiel 1.1.24. Aucun exécutable des outils de construction n’est distribué dans le source.
+La sortie attendue est `build/ShieldUpdater.cia`. Une compilation depuis ce source public diffère visuellement et musicalement du CIA officiel 1.1.26. Aucun exécutable des outils de construction n’est distribué dans le source.
 
 
 

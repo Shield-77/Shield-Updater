@@ -4,7 +4,7 @@ from pathlib import Path
 from PIL import Image
 
 root = Path(__file__).resolve().parents[1]
-names = ("lite", "standard", "mp4", "photo", "online-art", "converter", "downloader", "radio", "theme-music", "checker", "theme-maker")
+names = ("lite", "standard", "mp4", "photo", "online-art", "converter", "downloader", "radio", "theme-music", "checker", "theme-maker", "online-archive")
 data = bytearray()
 for name in names:
     image = Image.open(root / "assets" / f"icon-{name}.png").convert("RGB")

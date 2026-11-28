@@ -9,7 +9,7 @@ BUILD := build
 APP_TITLE := Shield Updater
 APP_AUTHOR := Yanis
 APP_DESCRIPTION := Shield app updates / Mises a jour des apps Shield
-CIA_VERSION := 28
+CIA_VERSION := 30
 MAKEROM ?= makerom
 BANNERTOOL ?= bannertool
 ARCH := -march=armv6k -mtune=mpcore -mfloat-abi=hard -mtp=soft

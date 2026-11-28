@@ -147,6 +147,16 @@ static const AppEntry APPS[] = {
         UINT64_C(0x000400000F77A100),
     },
     {
+        "Shield Online Archive",
+        "EXPERIMENTAL : audio en ligne",
+        "https://api.github.com/repos/Shield-77/Shield-Online-Archives/releases/latest",
+        "ShieldOnlineArchive.cia",
+        false,
+        "https://github.com/Shield-77/Shield-Online-Archives/releases/download/",
+        "ShieldOnlineArchive",
+        UINT64_C(0x000400000A211000),
+    },
+    {
         "Shield Updater",
         "Mises a jour des apps Shield.",
         "https://api.github.com/repos/Shield-77/Shield-Updater/releases/latest",
@@ -268,6 +278,7 @@ typedef struct {
 } UiTranslation;
 
 static const UiTranslation UI_TRANSLATIONS[] = {
+    {"EXPERIMENTAL : audio en ligne", "EXPERIMENTAL: online audio"},
     {"Shield DJ Lite", "Shield DJ Lite"},
     {"MP3/OGG, pitch, basse et reverb.", "MP3/OGG, pitch, bass and reverb."},
     {"Pochettes, vinyle et effets.", "Album art, vinyl and effects."},
