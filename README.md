@@ -2,6 +2,8 @@
 
 Application 3DS de Shield-77 pour consulter les releases de ses applications, télécharger leurs CIA et, si l’utilisateur le choisit, les installer. La [release 1.1.26](https://github.com/Shield-77/Shield-Updater/releases/tag/1.1.26) contient **ShieldUpdater.cia** (version CIA interne 30).
 
+**État du code public :** le Makefile utilise la version CIA interne 28, alors que la release 1.1.26 annonce la version interne 30. L'archive publique 1.1.24 est historique. La correspondance exacte du dernier CIA avec les sources publiques reste à établir. Les contrôles d'intégrité ne constituent pas une signature indépendante ni une garantie de sécurité absolue.
+
 ## Télécharger / Download
 
 **[ShieldUpdater.cia (1.1.26)](https://github.com/Shield-77/Shield-Updater/releases/download/1.1.26/ShieldUpdater.cia)** · [Toutes les releases](https://github.com/Shield-77/Shield-Updater/releases)
