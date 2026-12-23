@@ -1,3 +1,21 @@
+
+
+
+> [!NOTE]
+> ### SHIELD: The Undefined End
+>
+> Active development is on hold until summer 2027
+> (July/August) at the earliest, for personal and
+> financial reasons.
+>
+> All SHIELD projects remain free and open source.
+> Community contributions are still welcome.
+>
+> No confirmed return date.
+>
+> — Shield-77
+
+
 # Shield Updater
 
 Application 3DS de Shield-77 pour consulter les releases de ses applications, télécharger leurs CIA et, si l’utilisateur le choisit, les installer. La [release 1.1.26](https://github.com/Shield-77/Shield-Updater/releases/tag/1.1.26) contient **ShieldUpdater.cia** (version CIA interne 30).
